@@ -1,0 +1,233 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Cyril Degras, programmeur gameplay</title>
+<meta name="description" content="Portfolio de Cyril Degras, étudiant en développement de jeux vidéo à Paris : projets Unreal Engine, C++, Roblox et Unity.">
+<meta property="og:title" content="Cyril Degras, programmeur gameplay">
+<meta property="og:description" content="Portfolio de Cyril Degras, étudiant en développement de jeux vidéo à Paris : projets Unreal Engine, C++, Roblox et Unity.">
+<meta property="og:type" content="website">
+<meta name="theme-color" content="#c3dff5">
+<link rel="icon" href="images/icone.svg" type="image/svg+xml">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<a class="evite" href="#contenu">Aller au contenu</a>
+<header class="entete">
+  <div class="largeur">
+    <a class="nom" href="index.html">Cyril Degras</a>
+    <nav class="menu" aria-label="Menu principal">
+      <a href="#projets">Projets</a>
+      <a href="#parcours">Parcours</a>
+      <a href="contact.html">Contact</a>
+    </nav>
+  </div>
+</header>
+<main id="contenu">
+<section class="accueil">
+  <div class="largeur">
+    <div>
+      <h1>Je programme le gameplay de jeux vidéo.</h1>
+      <p class="intro">Je m’appelle Cyril Degras. Je suis en MSc Développeur de jeux vidéo au Gaming Campus Paris et je cherche une alternance, au rythme d’une semaine à l’école et trois semaines en entreprise.</p>
+      <div class="actions">
+        <a class="bouton" href="#projets">Voir mes projets</a>
+        <a class="bouton second" href="CV-Cyril-Degras.pdf" download>Télécharger mon CV</a>
+      </div>
+    </div>
+    <div class="ile">
+      <canvas id="ile" role="img" aria-label="Île en voxels avec une montagne enneigée, un lac et des arbres. On peut la creuser ou y poser des blocs à la souris ou au doigt."></canvas>
+      <div class="outils" hidden>
+        <button type="button" data-mode="creuser" aria-pressed="true">Creuser</button>
+        <button type="button" data-mode="construire" aria-pressed="false">Construire</button>
+        <button type="button" id="refaire">Recommencer</button>
+      </div>
+    </div>
+  </div>
+</section>
+
+<div id="projets" class="largeur">
+
+  <!-- Quand un jeu sort : renommer ce titre en « Projets publiés » et ajouter le lien avec
+       <p><a class="bouton" href="https://...">Jouer à Spellforge</a></p> dans la colonne de texte. -->
+  <section class="groupe">
+    <h2>Bientôt publié</h2>
+    <article class="projet vedette">
+      <div class="images">
+        <img src="images/spellforge-portail.webp" width="1148" height="800" alt="Portail magique ouvert, avec un tourbillon bleu dans un cadre de pierre">
+        <img src="images/spellforge-grotte.webp" width="1148" height="900" loading="lazy" alt="Grotte éclairée par des champignons lumineux, avec un puits au centre">
+        <img src="images/spellforge-boutique.webp" width="1148" height="900" loading="lazy" alt="Boutique de magie, avec un comptoir et des étagères de potions">
+      </div>
+      <div class="corps">
+        <div>
+          <h3>Spellforge</h3>
+          <p class="infos">Programmeur gameplay, projet scolaire en équipe. Unreal Engine 5, C++ et Blueprints.</p>
+        </div>
+        <div class="texte">
+          <p>Un jeu à la première personne où l’on extrait du minerai, où on le fond et où on le transporte avec des machines magiques. L’équipe prépare sa publication.</p>
+          <ul>
+            <li>Portails que l’on relie en composant quatre runes, et à travers lesquels on voit l’autre côté</li>
+            <li>Ramassage d’objets et placement précis des machines</li>
+            <li>Four, refroidisseur, sac spatial et dynamite</li>
+          </ul>
+        </div>
+      </div>
+    </article>
+  </section>
+
+  <section class="groupe" id="perso">
+    <h2>Projets personnels</h2>
+    <article class="projet avec-image">
+      <div class="texte">
+        <h3>XianxiaVoxel</h3>
+        <p class="infos">Moteur de jeu. C++20, Vulkan, HLSL.</p>
+        <p style="margin-top:1rem">Un moteur voxel construit sans Unity ni Unreal, pour un jeu d’action inspiré du xianxia, la fantasy chinoise des arts martiaux. Tout le terrain peut être creusé et reconstruit.</p>
+        <ul>
+          <li>Voxels de 25 cm, avec six niveaux de détail selon la distance</li>
+          <li>Mémoire des blocs de terrain réduite de 454 à 38 Mo grâce à une palette compressée</li>
+          <li>Génération des maillages quatre fois plus rapide avec un algorithme binaire</li>
+          <li>Combat, sauvegarde et cycle jour et nuit</li>
+        </ul>
+      </div>
+      <img src="images/xianxiavoxel-moteur.webp" width="1280" height="720" loading="lazy" alt="Terrain voxel vert avec une montagne enneigée, et le panneau de débogage du moteur affichant 538 images par seconde">
+    </article>
+    <article class="projet avec-image">
+      <div class="texte">
+        <h3>Untitled Ragdoll Fighting Game</h3>
+        <p class="infos">Jeu de combat multijoueur. Roblox, Luau.</p>
+        <p style="margin-top:1rem">Des personnages mous se battent sur des îles flottantes, et le dernier encore debout gagne la manche. C’est un prototype inspiré de Gang Beasts.</p>
+        <ul>
+          <li>Personnages entièrement animés par la physique</li>
+          <li>Coups de poing, coups de pied et prises pour soulever et lancer un adversaire</li>
+          <li>Matchs en ligne à partir de deux joueurs, avec manches et mode spectateur</li>
+        </ul>
+      </div>
+      <img src="images/ragdoll-combat.webp" width="1250" height="703" loading="lazy" alt="Sur une île flottante, un personnage rouge et un personnage vert se battent à côté d’un personnage bleu assommé">
+    </article>
+    <article class="projet sobre">
+      <div>
+        <h3>BrokenWorld</h3>
+        <p class="infos">Prototype de gravité. Unreal Engine 5, C++ et Blueprints.</p>
+      </div>
+      <div class="texte">
+        <p>Chaque planète et chaque île flottante a sa propre gravité. Le système en C++ gère les champs en sphère et en boîte, et des tests automatisés le vérifient.</p>
+      </div>
+    </article>
+  </section>
+
+  <section class="groupe" id="scolaires">
+    <h2>Projets scolaires</h2>
+    <article class="projet sobre">
+      <div>
+        <h3>R.0.B.0</h3>
+        <p class="infos">Programmeur gameplay, projet en équipe. Unreal Engine 5, C++ et Blueprints.</p>
+      </div>
+      <div class="texte">
+        <p>Un jeu d’aventure dans une station de science-fiction, dont le but est de s’échapper en vaisseau. On avance avec un pistolet à gravité, des plaques de pression, des caméras et un labyrinthe.</p>
+      </div>
+    </article>
+    <article class="projet sobre">
+      <div>
+        <h3>Classifieur d’e-mails</h3>
+        <p class="infos">Apprentissage automatique. Python, scikit-learn, SQLite.</p>
+      </div>
+      <div class="texte">
+        <p>Un modèle qui classe un e-mail comme normal, spam ou hameçonnage, entraîné à partir d’une base de 36 781 messages. Une interface permet de le tester, et un script montre les mots qui influencent sa décision.</p>
+      </div>
+    </article>
+    <article class="projet sobre">
+      <div>
+        <h3>Combat 2D</h3>
+        <p class="infos">Projet de licence en équipe. Unity.</p>
+      </div>
+      <div class="texte">
+        <p>Un jeu de combat dont j’ai réalisé l’interface, les effets sonores, la météo et le cycle jour et nuit.</p>
+      </div>
+    </article>
+    <article class="projet sobre">
+      <div>
+        <h3>Jeu de parcours</h3>
+        <p class="infos">Projet de licence. Unreal Engine 5.</p>
+      </div>
+      <div class="texte">
+        <p>Un prototype avec escalade, système de vie, dégâts de chute et réapparition.</p>
+      </div>
+    </article>
+  </section>
+
+  <section class="groupe" id="stage">
+    <h2>Projets de stage</h2>
+    <article class="projet sobre">
+      <div>
+        <h3>Stryge</h3>
+        <p class="infos">Programmeur gameplay, en équipe. Unreal Engine 5, Blueprints.</p>
+      </div>
+      <div class="texte">
+        <p>Un jeu d’horreur. J’ai travaillé sur la position accroupie, les points de sauvegarde, l’effondrement des conduits de ventilation et les effets sonores.</p>
+      </div>
+    </article>
+    <article class="projet sobre">
+      <div>
+        <h3>Application de régie</h3>
+        <p class="infos">Création des interfaces. Unreal Engine 5.</p>
+      </div>
+      <div class="texte">
+        <p>Un projet professionnel soumis à des contraintes de confidentialité. J’ai conçu et intégré les interfaces.</p>
+      </div>
+    </article>
+    <article class="projet sobre">
+      <div>
+        <h3>Scan de médicaments</h3>
+        <p class="infos">Centre Hospitalier de Saint-Esprit, juin 2024. Python.</p>
+      </div>
+      <div class="texte">
+        <p>Une application qui lit le code Data Matrix des boîtes de médicaments, retrouve les informations associées et les enregistre dans la base de l’hôpital.</p>
+      </div>
+    </article>
+  </section>
+
+  <section class="groupe" id="parcours">
+    <h2>Parcours</h2>
+    <div class="parcours">
+      <div>
+        <h3>Formation</h3>
+        <dl>
+          <dt>MSc Développeur de jeux vidéo</dt>
+          <dd>Gaming Campus Paris, 2025 à 2027</dd>
+          <dt>Licence Sciences du numérique</dt>
+          <dd>Institut Catholique Européen des Amériques, Fort-de-France, 2022 à 2025</dd>
+        </dl>
+      </div>
+      <div>
+        <h3>Expérience</h3>
+        <dl>
+          <dt>Junior Entreprise de l’ICEA</dt>
+          <dd>Sites WordPress, gestion des équipes et du matériel, novembre 2023 à juin 2024</dd>
+          <dt>Centre Hospitalier de Saint-Esprit</dt>
+          <dd>Stage informatique, juin 2024</dd>
+        </dl>
+      </div>
+      <div>
+        <h3>Compétences</h3>
+        <dl>
+          <dt>Moteurs</dt>
+          <dd>Unreal Engine, Unity 2D</dd>
+          <dt>Langages</dt>
+          <dd>C++, C#, Blueprints, Python, Java, Luau</dd>
+          <dt>Outils et langues</dt>
+          <dd>Git, WordPress, anglais C1</dd>
+        </dl>
+      </div>
+    </div>
+  </section>
+</div>
+</main>
+<footer class="pied">
+  <div class="largeur">
+    <span>Cyril Degras, Paris</span>
+    <span><a href="https://github.com/CyrilGaming">GitHub</a><a href="CV-Cyril-Degras.pdf">CV (PDF)</a><a href="contact.html">Contact</a></span>
+  </div>
+</footer>
+<script src="js/ile.js" defer></script>
+</body>
+</html>
