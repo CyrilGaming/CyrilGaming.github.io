@@ -4,11 +4,25 @@
   const etat = document.getElementById('etat');
   const bouton = form.querySelector('button');
 
+  const MESSAGES = {
+    fr: {
+      envoi: 'Envoi en cours…',
+      ok: 'Message envoyé. Je vous répondrai par e-mail.',
+      erreur: 'Le message n’est pas parti. Réessayez, ou écrivez à alexandre.degras@gmail.com.',
+    },
+    en: {
+      envoi: 'Sending…',
+      ok: 'Message sent. I will reply by email.',
+      erreur: 'Your message was not sent. Try again, or write to alexandre.degras@gmail.com.',
+    },
+  };
+  const dire = cle => { etat.textContent = MESSAGES[document.documentElement.lang === 'en' ? 'en' : 'fr'][cle]; };
+
   form.addEventListener('submit', async e => {
     e.preventDefault();
     bouton.disabled = true;
     etat.className = 'etat';
-    etat.textContent = 'Envoi en cours…';
+    dire('envoi');
     try {
       const rep = await fetch(form.action.replace('formsubmit.co/', 'formsubmit.co/ajax/'), {
         method: 'POST',
@@ -19,11 +33,11 @@
       if (!rep.ok || String(data.success) !== 'true') throw new Error(data.message);
       form.reset();
       etat.classList.add('ok');
-      etat.textContent = 'Message envoyé. Je vous répondrai par e-mail.';
+      dire('ok');
     } catch (err) {
       console.error('Formulaire :', err);
       etat.classList.add('erreur');
-      etat.textContent = 'Le message n’est pas parti. Réessayez, ou écrivez à alexandre.degras@gmail.com.';
+      dire('erreur');
     } finally {
       bouton.disabled = false;
     }

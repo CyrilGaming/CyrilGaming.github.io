@@ -3,36 +3,41 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Contacter Cyril Degras</title>
-<meta name="description" content="Envoyer un message à Cyril Degras, programmeur gameplay à Paris.">
+<title data-en="Contact Cyril Degras">Contacter Cyril Degras</title>
+<meta name="description" content="Envoyer un message à Cyril Degras, programmeur gameplay à Paris." data-en-content="Send a message to Cyril Degras, gameplay programmer in Paris.">
 <meta property="og:title" content="Contacter Cyril Degras">
 <meta property="og:description" content="Envoyer un message à Cyril Degras, programmeur gameplay à Paris.">
 <meta property="og:type" content="website">
-<meta name="theme-color" content="#c3dff5">
+<meta name="color-scheme" content="light dark">
 <link rel="icon" href="images/icone.svg" type="image/svg+xml">
+<script src="js/theme.js"></script>
 <link rel="stylesheet" href="css/style.css">
 </head>
 <body class="page-contact">
-<a class="evite" href="#contenu">Aller au contenu</a>
+<a class="evite" href="#contenu" data-en="Skip to content">Aller au contenu</a>
 <header class="entete">
   <div class="largeur">
     <a class="nom" href="index.html">Cyril Degras</a>
-    <nav class="menu" aria-label="Menu principal">
-      <a href="index.html#projets">Projets</a>
-      <a href="index.html#parcours">Parcours</a>
+    <nav class="menu" aria-label="Menu principal" data-en-aria-label="Main menu">
+      <a href="index.html#projets" data-en="Projects">Projets</a>
+      <a href="index.html#parcours" data-en="Background">Parcours</a>
       <a href="contact.html" aria-current="page">Contact</a>
     </nav>
+    <div class="reglages">
+      <button type="button" id="langue" lang="en">English</button>
+      <button type="button" id="theme">Mode nuit</button>
+    </div>
   </div>
 </header>
 <main id="contenu" class="largeur contact">
   <div>
-    <h1>Écrivez-moi</h1>
-    <p class="infos">Une offre d’alternance, une question sur un projet : votre message arrive directement dans ma boîte e-mail.</p>
+    <h1 data-en="Write to me">Écrivez-moi</h1>
+    <p class="infos" data-en="A job offer, a question about a project: your message goes straight to my inbox.">Une offre d’alternance, une question sur un projet : votre message arrive directement dans ma boîte e-mail.</p>
     <dl class="coordonnees">
-      <dt>E-mail</dt>
+      <dt data-en="Email">E-mail</dt>
       <dd><a href="mailto:alexandre.degras@gmail.com">alexandre.degras@gmail.com</a></dd>
-      <dt>Téléphone</dt>
-      <dd><a href="tel:+33768521017">07 68 52 10 17</a></dd>
+      <dt data-en="Phone">Téléphone</dt>
+      <dd><a href="tel:+33768521017">+33 7 68 52 10 17</a></dd>
       <dt>GitHub</dt>
       <dd><a href="https://github.com/CyrilGaming">CyrilGaming</a></dd>
     </dl>
@@ -42,28 +47,29 @@
     <input type="hidden" name="_template" value="table">
     <div class="piege" aria-hidden="true"><input type="text" name="_honey" tabindex="-1" autocomplete="off"></div>
     <div class="champ">
-      <label for="nom">Nom</label>
+      <label for="nom" data-en="Name">Nom</label>
       <input id="nom" name="name" autocomplete="name" required>
     </div>
     <div class="champ">
-      <label for="email">Votre e-mail</label>
+      <label for="email" data-en="Your email">Votre e-mail</label>
       <input id="email" name="email" type="email" autocomplete="email" required>
     </div>
     <div class="champ">
       <label for="message">Message</label>
       <textarea id="message" name="message" required></textarea>
     </div>
-    <button class="bouton" type="submit">Envoyer le message</button>
+    <button class="bouton" type="submit" data-en="Send message">Envoyer le message</button>
     <p id="etat" class="etat" role="status"></p>
-    <p class="petit">Le message est transmis par le service FormSubmit.</p>
+    <p class="petit" data-en="Your message is delivered by FormSubmit.">Le message est transmis par le service FormSubmit.</p>
   </form>
 </main>
 <footer class="pied">
   <div class="largeur">
     <span>Cyril Degras, Paris</span>
-    <span><a href="https://github.com/CyrilGaming">GitHub</a><a href="CV-Cyril-Degras.pdf">CV (PDF)</a><a href="contact.html">Contact</a></span>
+    <span><a href="https://github.com/CyrilGaming">GitHub</a><a href="CV-Cyril-Degras.pdf" data-en="CV (PDF, in French)">CV (PDF)</a><a href="contact.html">Contact</a></span>
   </div>
 </footer>
+<script src="js/site.js" defer></script>
 <script src="js/contact.js" defer></script>
 </body>
 </html>
