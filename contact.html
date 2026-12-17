@@ -42,10 +42,12 @@
       <dd><a href="https://github.com/CyrilGaming">CyrilGaming</a></dd>
     </dl>
   </div>
-  <form id="formulaire" action="https://formsubmit.co/alexandre.degras@gmail.com" method="post">
-    <input type="hidden" name="_subject" value="Nouveau message depuis le portfolio">
-    <input type="hidden" name="_template" value="table">
-    <div class="piege" aria-hidden="true"><input type="text" name="_honey" tabindex="-1" autocomplete="off"></div>
+  <form id="formulaire" action="https://api.web3forms.com/submit" method="post">
+    <!-- Clé publique Web3Forms : à créer sur https://web3forms.com avec l'adresse qui reçoit les messages. -->
+    <input type="hidden" name="access_key" value="91525621-2f80-4f70-8e4e-f5f996f5f555">
+    <input type="hidden" name="subject" value="Nouveau message depuis le portfolio">
+    <input type="hidden" name="from_name" value="Portfolio">
+    <div class="piege" aria-hidden="true"><input type="checkbox" name="botcheck" tabindex="-1"></div>
     <div class="champ">
       <label for="nom" data-en="Name">Nom</label>
       <input id="nom" name="name" autocomplete="name" required>
@@ -60,7 +62,7 @@
     </div>
     <button class="bouton" type="submit" data-en="Send message">Envoyer le message</button>
     <p id="etat" class="etat" role="status"></p>
-    <p class="petit" data-en="Your message is delivered by FormSubmit.">Le message est transmis par le service FormSubmit.</p>
+    <p class="petit" data-en="Your message is delivered by Web3Forms.">Le message est transmis par le service Web3Forms.</p>
   </form>
 </main>
 <footer class="pied">
