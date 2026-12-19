@@ -58,10 +58,13 @@
   <div class="largeur apparait">
     <h2 data-en="Coming soon">Bientôt publié</h2>
     <div class="cartes une">
-        <a class="carte vedette" href="projet-spellforge.html">
+        <article class="carte vedette">
           <span class="vignette"><img src="images/spellforge-portail.webp" width="1148" height="800" loading="lazy" alt="Portail magique ouvert, avec un tourbillon bleu dans un cadre de pierre" data-en-alt="Open magic portal, a blue swirl in a stone frame"></span>
-          <span class="nom-projet" data-en="Spellforge">Spellforge</span>
-        </a>
+          <div class="carte-texte">
+            <h3 class="nom-projet" data-en="Spellforge">Spellforge</h3>
+            <a class="bouton second" href="projet-spellforge.html" aria-label="Voir le projet Spellforge" data-en-aria-label="See the Spellforge project" data-en="See the project">Voir le projet</a>
+          </div>
+        </article>
       </div>
   </div>
 </section>
@@ -71,61 +74,91 @@
     <div class="titre-onglets">
       <h2 data-en="My projects">Mes projets</h2>
       <div class="onglets" role="tablist" aria-label="Type de projet" data-en-aria-label="Project type" hidden>
-        <button type="button" role="tab" id="onglet-perso" aria-controls="perso" aria-selected="true" data-en="Personal">Personnels</button>
+        <button type="button" role="tab" id="onglet-stage" aria-controls="stage" aria-selected="true" data-en="Internship">Stage</button>
         <button type="button" role="tab" id="onglet-scolaires" aria-controls="scolaires" aria-selected="false" tabindex="-1" data-en="School">Scolaires</button>
-        <button type="button" role="tab" id="onglet-stage" aria-controls="stage" aria-selected="false" tabindex="-1" data-en="Internship">Stage</button>
-      </div>
-    </div>
-    <div class="panneau" id="perso" role="tabpanel" aria-labelledby="onglet-perso">
-      <div class="cartes">
-        <a class="carte" href="projet-xianxiavoxel.html">
-          <span class="vignette"><img src="images/xianxiavoxel-moteur.webp" width="1280" height="720" loading="lazy" alt="Terrain voxel vert avec une montagne enneigée, et le panneau de débogage du moteur affichant 538 images par seconde" data-en-alt="Green voxel terrain with a snowy mountain, and the engine debug panel showing 538 frames per second"></span>
-          <span class="nom-projet" data-en="XianxiaVoxel">XianxiaVoxel</span>
-        </a>
-        <a class="carte" href="projet-ragdoll.html">
-          <span class="vignette"><img src="images/ragdoll-combat.webp" width="1250" height="703" loading="lazy" alt="Sur une île flottante, un personnage rouge et un personnage vert se battent à côté d’un personnage bleu assommé" data-en-alt="On a floating island, a red character and a green character fight next to a knocked-out blue one"></span>
-          <span class="nom-projet" data-en="Untitled Ragdoll Fighting Game">Untitled Ragdoll Fighting Game</span>
-        </a>
-        <a class="carte" href="projet-brokenworld.html">
-          <span class="vignette vide"><span data-en="Image coming soon">Image à venir</span></span>
-          <span class="nom-projet" data-en="BrokenWorld">BrokenWorld</span>
-        </a>
-      </div>
-    </div>
-    <div class="panneau" id="scolaires" role="tabpanel" aria-labelledby="onglet-scolaires">
-      <div class="cartes">
-        <a class="carte" href="projet-robo.html">
-          <span class="vignette vide"><span data-en="Image coming soon">Image à venir</span></span>
-          <span class="nom-projet" data-en="R.0.B.0">R.0.B.0</span>
-        </a>
-        <a class="carte" href="projet-classifieur.html">
-          <span class="vignette vide"><span data-en="Image coming soon">Image à venir</span></span>
-          <span class="nom-projet" data-en="Email classifier">Classifieur d’e-mails</span>
-        </a>
-        <a class="carte" href="projet-combat-2d.html">
-          <span class="vignette vide"><span data-en="Image coming soon">Image à venir</span></span>
-          <span class="nom-projet" data-en="2D fighting game">Combat 2D</span>
-        </a>
-        <a class="carte" href="projet-parcours.html">
-          <span class="vignette vide"><span data-en="Image coming soon">Image à venir</span></span>
-          <span class="nom-projet" data-en="Parkour game">Jeu de parcours</span>
-        </a>
+        <button type="button" role="tab" id="onglet-perso" aria-controls="perso" aria-selected="false" tabindex="-1" data-en="Personal">Personnels</button>
       </div>
     </div>
     <div class="panneau" id="stage" role="tabpanel" aria-labelledby="onglet-stage">
       <div class="cartes">
-        <a class="carte" href="projet-stryge.html">
-          <span class="vignette vide"><span data-en="Image coming soon">Image à venir</span></span>
-          <span class="nom-projet" data-en="Stryge">Stryge</span>
-        </a>
-        <a class="carte" href="projet-regie.html">
-          <span class="vignette vide"><span data-en="Confidential visuals">Visuels confidentiels</span></span>
-          <span class="nom-projet" data-en="Control room application">Application de régie</span>
-        </a>
-        <a class="carte" href="projet-scan.html">
-          <span class="vignette vide"><span data-en="Image coming soon">Image à venir</span></span>
-          <span class="nom-projet" data-en="Medicine scanner">Scan de médicaments</span>
-        </a>
+        <article class="carte">
+          <span class="vignette"><img src="images/image-a-venir.svg" width="1600" height="1000" loading="lazy" alt="Image à venir" data-en-alt="Image coming soon"></span>
+          <div class="carte-texte">
+            <h3 class="nom-projet" data-en="Stryge">Stryge</h3>
+            <a class="bouton second" href="projet-stryge.html" aria-label="Voir le projet Stryge" data-en-aria-label="See the Stryge project" data-en="See the project">Voir le projet</a>
+          </div>
+        </article>
+        <article class="carte">
+          <span class="vignette"><img src="images/image-a-venir.svg" width="1600" height="1000" loading="lazy" alt="Visuels confidentiels" data-en-alt="Confidential visuals"></span>
+          <div class="carte-texte">
+            <h3 class="nom-projet" data-en="Control room application">Application de régie</h3>
+            <a class="bouton second" href="projet-regie.html" aria-label="Voir le projet Application de régie" data-en-aria-label="See the Control room application project" data-en="See the project">Voir le projet</a>
+          </div>
+        </article>
+        <article class="carte">
+          <span class="vignette"><img src="images/image-a-venir.svg" width="1600" height="1000" loading="lazy" alt="Image à venir" data-en-alt="Image coming soon"></span>
+          <div class="carte-texte">
+            <h3 class="nom-projet" data-en="Medicine scanner">Scan de médicaments</h3>
+            <a class="bouton second" href="projet-scan.html" aria-label="Voir le projet Scan de médicaments" data-en-aria-label="See the Medicine scanner project" data-en="See the project">Voir le projet</a>
+          </div>
+        </article>
+      </div>
+    </div>
+    <div class="panneau" id="scolaires" role="tabpanel" aria-labelledby="onglet-scolaires">
+      <div class="cartes">
+        <article class="carte">
+          <span class="vignette"><img src="images/image-a-venir.svg" width="1600" height="1000" loading="lazy" alt="Image à venir" data-en-alt="Image coming soon"></span>
+          <div class="carte-texte">
+            <h3 class="nom-projet" data-en="R.0.B.0">R.0.B.0</h3>
+            <a class="bouton second" href="projet-robo.html" aria-label="Voir le projet R.0.B.0" data-en-aria-label="See the R.0.B.0 project" data-en="See the project">Voir le projet</a>
+          </div>
+        </article>
+        <article class="carte">
+          <span class="vignette"><img src="images/image-a-venir.svg" width="1600" height="1000" loading="lazy" alt="Image à venir" data-en-alt="Image coming soon"></span>
+          <div class="carte-texte">
+            <h3 class="nom-projet" data-en="Email classifier">Classifieur d’e-mails</h3>
+            <a class="bouton second" href="projet-classifieur.html" aria-label="Voir le projet Classifieur d’e-mails" data-en-aria-label="See the Email classifier project" data-en="See the project">Voir le projet</a>
+          </div>
+        </article>
+        <article class="carte">
+          <span class="vignette"><img src="images/image-a-venir.svg" width="1600" height="1000" loading="lazy" alt="Image à venir" data-en-alt="Image coming soon"></span>
+          <div class="carte-texte">
+            <h3 class="nom-projet" data-en="2D fighting game">Combat 2D</h3>
+            <a class="bouton second" href="projet-combat-2d.html" aria-label="Voir le projet Combat 2D" data-en-aria-label="See the 2D fighting game project" data-en="See the project">Voir le projet</a>
+          </div>
+        </article>
+        <article class="carte">
+          <span class="vignette"><img src="images/image-a-venir.svg" width="1600" height="1000" loading="lazy" alt="Image à venir" data-en-alt="Image coming soon"></span>
+          <div class="carte-texte">
+            <h3 class="nom-projet" data-en="Parkour game">Jeu de parcours</h3>
+            <a class="bouton second" href="projet-parcours.html" aria-label="Voir le projet Jeu de parcours" data-en-aria-label="See the Parkour game project" data-en="See the project">Voir le projet</a>
+          </div>
+        </article>
+      </div>
+    </div>
+    <div class="panneau" id="perso" role="tabpanel" aria-labelledby="onglet-perso">
+      <div class="cartes">
+        <article class="carte">
+          <span class="vignette"><img src="images/xianxiavoxel-moteur.webp" width="1280" height="720" loading="lazy" alt="Terrain voxel vert avec une montagne enneigée, et le panneau de débogage du moteur affichant 538 images par seconde" data-en-alt="Green voxel terrain with a snowy mountain, and the engine debug panel showing 538 frames per second"></span>
+          <div class="carte-texte">
+            <h3 class="nom-projet" data-en="XianxiaVoxel">XianxiaVoxel</h3>
+            <a class="bouton second" href="projet-xianxiavoxel.html" aria-label="Voir le projet XianxiaVoxel" data-en-aria-label="See the XianxiaVoxel project" data-en="See the project">Voir le projet</a>
+          </div>
+        </article>
+        <article class="carte">
+          <span class="vignette"><img src="images/ragdoll-combat.webp" width="1250" height="703" loading="lazy" alt="Sur une île flottante, un personnage rouge et un personnage vert se battent à côté d’un personnage bleu assommé" data-en-alt="On a floating island, a red character and a green character fight next to a knocked-out blue one"></span>
+          <div class="carte-texte">
+            <h3 class="nom-projet" data-en="Untitled Ragdoll Fighting Game">Untitled Ragdoll Fighting Game</h3>
+            <a class="bouton second" href="projet-ragdoll.html" aria-label="Voir le projet Untitled Ragdoll Fighting Game" data-en-aria-label="See the Untitled Ragdoll Fighting Game project" data-en="See the project">Voir le projet</a>
+          </div>
+        </article>
+        <article class="carte">
+          <span class="vignette"><img src="images/image-a-venir.svg" width="1600" height="1000" loading="lazy" alt="Image à venir" data-en-alt="Image coming soon"></span>
+          <div class="carte-texte">
+            <h3 class="nom-projet" data-en="BrokenWorld">BrokenWorld</h3>
+            <a class="bouton second" href="projet-brokenworld.html" aria-label="Voir le projet BrokenWorld" data-en-aria-label="See the BrokenWorld project" data-en="See the project">Voir le projet</a>
+          </div>
+        </article>
       </div>
     </div>
   </div>

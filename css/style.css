@@ -166,21 +166,27 @@ textarea{min-height:11rem;resize:vertical}
 .pied a{color:#fff}
 .pied a+a{margin-left:1.25rem}
 
-/* Cartes de projet : image et nom, menant à la page du projet */
-.cartes{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:2.5rem 2rem;margin-top:2.25rem}
-.cartes.une{grid-template-columns:minmax(0,1fr)}
+/* Cartes de projet : image, titre et bouton vers la page du projet.
+   Les images font 60 % de leur ancienne taille. */
+.cartes{display:grid;grid-template-columns:repeat(3,minmax(0,calc((100% - 4rem) / 3 * .6)));gap:2.5rem 2rem;margin-top:2.25rem}
 .panneau .cartes{margin-top:0}
-.carte{display:block;color:var(--texte);text-decoration:none}
+.carte{color:var(--texte);display:flex;flex-direction:column}
+.carte-texte{flex:1;display:flex;flex-direction:column;align-items:flex-start}
 .vignette{display:block;aspect-ratio:16/10;border-radius:6px;overflow:hidden;background:var(--vide-a)}
-.bande .vignette img{width:100%;height:100%;object-fit:cover;border-radius:0;transition:transform .45s cubic-bezier(.2,.7,.2,1)}
-.vide{display:grid;place-items:center;color:var(--doux);font-weight:700;
-  background:repeating-conic-gradient(var(--vide-a) 0 25%,var(--vide-b) 0 50%) 0 0/44px 44px}
+.bande .vignette img{width:100%;height:100%;object-fit:cover;border-radius:0}
+.vide{display:grid;place-items:center;text-align:center;padding:.5rem;color:var(--doux);font-weight:700;font-size:.95rem;
+  background:repeating-conic-gradient(var(--vide-a) 0 25%,var(--vide-b) 0 50%) 0 0/36px 36px}
 .bande.nuit .vide{--vide-a:#3a2160;--vide-b:#341c57;color:#cdbfe0}
-.nom-projet{display:block;font:700 1.4rem/1.2 "Bricolage",sans-serif;margin-top:.85rem;text-decoration:underline;text-decoration-color:transparent;text-decoration-thickness:2px;text-underline-offset:.2em;transition:text-decoration-color .2s}
-.carte:hover .nom-projet,.carte:focus-visible .nom-projet{text-decoration-color:currentColor}
-.carte:hover .vignette img{transform:scale(1.04)}
+.nom-projet{font:700 1.3rem/1.2 "Bricolage",sans-serif;margin:.85rem 0 .9rem}
+.carte .bouton{margin-top:auto;padding:.65rem 1rem;font-size:1rem}
+.cartes.une{grid-template-columns:minmax(0,1fr)}
+.vedette{display:grid;grid-template-columns:minmax(0,3fr) minmax(0,2fr);gap:2.5rem;align-items:center}
 .vedette .vignette{aspect-ratio:21/9}
-.vedette .nom-projet{font-size:clamp(2rem,4vw,3rem);font-weight:800;letter-spacing:-.02em}
+.vedette .nom-projet{font-size:clamp(2rem,4vw,3rem);font-weight:800;letter-spacing:-.02em;margin-top:0}
+.vedette .carte-texte{flex:none}
+.vedette .bouton{margin-top:0}
+.bande.nuit .bouton.second{border-color:#cba6f7;color:#fff}
+.bande.nuit .bouton.second:hover{background:#cba6f7;color:#2a1547}
 
 /* Page d'un projet */
 .tete-projet .largeur{display:block;padding-block:2rem 6.5rem}
@@ -204,13 +210,16 @@ textarea{min-height:11rem;resize:vertical}
 .suivant a{font:700 1.5rem "Bricolage",sans-serif}
 
 @media(max-width:800px){
-  .cartes,.detail,.galerie,.accueil .largeur,.avec-image,.avec-image.inverse,.vedette .corps,.grille,#stage,.parcours,.contact{grid-template-columns:minmax(0,1fr)}
+  .detail,.galerie,.accueil .largeur,.avec-image,.avec-image.inverse,.vedette .corps,.grille,#stage,.parcours,.contact{grid-template-columns:minmax(0,1fr)}
   .accueil .largeur{gap:1rem;padding-bottom:7rem}
   .avec-image{gap:1.5rem}
   .inverse img{order:0}
   .galerie{grid-template-rows:auto;aspect-ratio:auto}
   .galerie img:first-child{grid-row:auto}
   .vedette .vignette{aspect-ratio:16/10}
+  .cartes{grid-template-columns:minmax(0,60%)}
+  .vedette{grid-template-columns:minmax(0,60%);gap:0}
+  .vedette .nom-projet{margin-top:.85rem}
   .detail{gap:2rem}
   .contact{gap:2.5rem}
   .entete{position:static}
