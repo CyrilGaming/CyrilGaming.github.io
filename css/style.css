@@ -188,6 +188,12 @@ textarea{min-height:11rem;resize:vertical}
 .bande.nuit .bouton.second{border-color:#cba6f7;color:#fff}
 .bande.nuit .bouton.second:hover{background:#cba6f7;color:#2a1547}
 
+.attente{position:relative}
+.etiquette{position:absolute;left:0;right:0;bottom:12%;text-align:center;font-weight:700;font-size:.9rem;color:#566072}
+.visuels .attente .etiquette{font-size:1rem}
+[data-theme=nuit] .attente img,.bande.nuit .attente img{filter:invert(.87) hue-rotate(180deg)}
+[data-theme=nuit] .attente .etiquette,.bande.nuit .attente .etiquette{color:#c3cbd8}
+
 /* Page d'un projet : texte et faits à gauche, images plus petites à droite */
 .tete-projet .largeur{display:block;padding-block:1.75rem 6.5rem}
 .retour{margin-bottom:.5rem}
@@ -205,7 +211,7 @@ textarea{min-height:11rem;resize:vertical}
 .faits dd{margin:.15rem 0 0;color:var(--doux)}
 .visuels{display:grid;gap:.6rem;max-width:26rem;justify-self:end;width:100%}
 .visuels .miniatures{display:grid;grid-template-columns:1fr 1fr;gap:.6rem}
-.visuels img{display:block;width:100%;height:auto;aspect-ratio:16/10;object-fit:cover;border-radius:6px}
+.visuels img,.visuels .vignette{display:block;width:100%;height:auto;aspect-ratio:16/10;object-fit:cover;border-radius:6px}
 .suivant{margin-top:4rem;padding-top:1.5rem;border-top:1px solid var(--trait);display:flex;flex-wrap:wrap;gap:1rem 1.5rem;align-items:center;justify-content:space-between}
 
 @media(max-width:800px){
