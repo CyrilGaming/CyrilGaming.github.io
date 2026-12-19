@@ -52,33 +52,17 @@
   </div>
 </section>
 
-<!-- Quand Spellforge sort : remplacer « Bientôt publié » par « Projet publié » (et data-en par
-     « Published project »), puis ajouter dans la colonne de texte :
-     <p><a class="bouton" href="https://..." data-en="Play Spellforge">Jouer à Spellforge</a></p> -->
+<!-- Quand Spellforge sort : dans projets.py, changer cat et CAT['projets'] en « Projet publié »
+     et ajouter le lien du jeu dans son texte. -->
 <section class="bande nuit" id="projets">
   <div class="largeur apparait">
     <h2 data-en="Coming soon">Bientôt publié</h2>
-    <article class="vedette">
-      <div class="images">
-        <img src="images/spellforge-portail.webp" width="1148" height="800" loading="lazy" alt="Portail magique ouvert, avec un tourbillon bleu dans un cadre de pierre" data-en-alt="Open magic portal, a blue swirl in a stone frame">
-        <img src="images/spellforge-grotte.webp" width="1148" height="900" loading="lazy" alt="Grotte éclairée par des champignons lumineux, avec un puits au centre" data-en-alt="Cave lit by glowing mushrooms, with a pit in the middle">
-        <img src="images/spellforge-boutique.webp" width="1148" height="900" loading="lazy" alt="Boutique de magie, avec un comptoir et des étagères de potions" data-en-alt="Magic shop with a counter and shelves of potions">
+    <div class="cartes une">
+        <a class="carte vedette" href="projet-spellforge.html">
+          <span class="vignette"><img src="images/spellforge-portail.webp" width="1148" height="800" loading="lazy" alt="Portail magique ouvert, avec un tourbillon bleu dans un cadre de pierre" data-en-alt="Open magic portal, a blue swirl in a stone frame"></span>
+          <span class="nom-projet" data-en="Spellforge">Spellforge</span>
+        </a>
       </div>
-      <div class="corps">
-        <div>
-          <h3>Spellforge</h3>
-          <p class="infos" data-en="Gameplay programmer, school team project. Unreal Engine 5, C++ and Blueprints.">Programmeur gameplay, projet scolaire en équipe. Unreal Engine 5, C++ et Blueprints.</p>
-        </div>
-        <div class="texte">
-          <p data-en="A first-person game where you mine ore, smelt it and move it around with magic machines. The team is preparing its release.">Un jeu à la première personne où l’on extrait du minerai, où on le fond et où on le transporte avec des machines magiques. L’équipe prépare sa publication.</p>
-          <ul>
-            <li data-en="Portals you link by dialing four runes, and can see through to the other side">Portails que l’on relie en composant quatre runes, et à travers lesquels on voit l’autre côté</li>
-            <li data-en="Object pickup and precise machine placement">Ramassage d’objets et placement précis des machines</li>
-            <li data-en="Furnace, cooler, spatial bag and dynamite">Four, refroidisseur, sac spatial et dynamite</li>
-          </ul>
-        </div>
-      </div>
-    </article>
   </div>
 </section>
 
@@ -92,81 +76,57 @@
         <button type="button" role="tab" id="onglet-stage" aria-controls="stage" aria-selected="false" tabindex="-1" data-en="Internship">Stage</button>
       </div>
     </div>
-
     <div class="panneau" id="perso" role="tabpanel" aria-labelledby="onglet-perso">
-      <article class="projet avec-image">
-        <div class="texte">
-          <h3>XianxiaVoxel</h3>
-          <p class="infos" data-en="Game engine. C++20, Vulkan, HLSL.">Moteur de jeu. C++20, Vulkan, HLSL.</p>
-          <p data-en="A voxel engine built without Unity or Unreal, for an action game inspired by xianxia, Chinese martial arts fantasy. All of the terrain can be dug out and rebuilt.">Un moteur voxel construit sans Unity ni Unreal, pour un jeu d’action inspiré du xianxia, la fantasy chinoise des arts martiaux. Tout le terrain peut être creusé et reconstruit.</p>
-          <ul>
-            <li data-en="25 cm voxels, with six levels of detail based on distance">Voxels de 25 cm, avec six niveaux de détail selon la distance</li>
-            <li data-en="Terrain chunk memory cut from 454 to 38 MB with a compressed palette">Mémoire des blocs de terrain réduite de 454 à 38 Mo grâce à une palette compressée</li>
-            <li data-en="Mesh generation four times faster with a binary algorithm">Génération des maillages quatre fois plus rapide avec un algorithme binaire</li>
-            <li data-en="Combat, saves and a day and night cycle">Combat, sauvegarde et cycle jour et nuit</li>
-          </ul>
-        </div>
-        <img src="images/xianxiavoxel-moteur.webp" width="1280" height="720" loading="lazy" alt="Terrain voxel vert avec une montagne enneigée, et le panneau de débogage du moteur affichant 538 images par seconde" data-en-alt="Green voxel terrain with a snowy mountain, and the engine debug panel showing 538 frames per second">
-      </article>
-      <article class="projet avec-image inverse">
-        <div class="texte">
-          <h3>Untitled Ragdoll Fighting Game</h3>
-          <p class="infos" data-en="Multiplayer fighting game. Roblox, Luau.">Jeu de combat multijoueur. Roblox, Luau.</p>
-          <p data-en="Floppy characters fight on floating islands, and the last one standing wins the round. This is a prototype inspired by Gang Beasts.">Des personnages mous se battent sur des îles flottantes, et le dernier encore debout gagne la manche. C’est un prototype inspiré de Gang Beasts.</p>
-          <ul>
-            <li data-en="Characters animated entirely by physics">Personnages entièrement animés par la physique</li>
-            <li data-en="Punches, kicks, and grabs to lift and throw an opponent">Coups de poing, coups de pied et prises pour soulever et lancer un adversaire</li>
-            <li data-en="Online matches for two or more players, with rounds and a spectator mode">Matchs en ligne à partir de deux joueurs, avec manches et mode spectateur</li>
-          </ul>
-        </div>
-        <img src="images/ragdoll-combat.webp" width="1250" height="703" loading="lazy" alt="Sur une île flottante, un personnage rouge et un personnage vert se battent à côté d’un personnage bleu assommé" data-en-alt="On a floating island, a red character and a green character fight next to a knocked-out blue one">
-      </article>
-      <article class="fiche">
-        <h3>BrokenWorld</h3>
-        <p class="infos" data-en="Gravity prototype. Unreal Engine 5, C++ and Blueprints.">Prototype de gravité. Unreal Engine 5, C++ et Blueprints.</p>
-        <p data-en="Every planet and floating island has its own gravity. The C++ system handles sphere and box fields, and automated tests check it.">Chaque planète et chaque île flottante a sa propre gravité. Le système en C++ gère les champs en sphère et en boîte, et des tests automatisés le vérifient.</p>
-      </article>
+      <div class="cartes">
+        <a class="carte" href="projet-xianxiavoxel.html">
+          <span class="vignette"><img src="images/xianxiavoxel-moteur.webp" width="1280" height="720" loading="lazy" alt="Terrain voxel vert avec une montagne enneigée, et le panneau de débogage du moteur affichant 538 images par seconde" data-en-alt="Green voxel terrain with a snowy mountain, and the engine debug panel showing 538 frames per second"></span>
+          <span class="nom-projet" data-en="XianxiaVoxel">XianxiaVoxel</span>
+        </a>
+        <a class="carte" href="projet-ragdoll.html">
+          <span class="vignette"><img src="images/ragdoll-combat.webp" width="1250" height="703" loading="lazy" alt="Sur une île flottante, un personnage rouge et un personnage vert se battent à côté d’un personnage bleu assommé" data-en-alt="On a floating island, a red character and a green character fight next to a knocked-out blue one"></span>
+          <span class="nom-projet" data-en="Untitled Ragdoll Fighting Game">Untitled Ragdoll Fighting Game</span>
+        </a>
+        <a class="carte" href="projet-brokenworld.html">
+          <span class="vignette vide"><span data-en="Image coming soon">Image à venir</span></span>
+          <span class="nom-projet" data-en="BrokenWorld">BrokenWorld</span>
+        </a>
+      </div>
     </div>
-
-    <div class="panneau grille" id="scolaires" role="tabpanel" aria-labelledby="onglet-scolaires">
-      <article class="fiche">
-        <h3>R.0.B.0</h3>
-        <p class="infos" data-en="Gameplay programmer, team project. Unreal Engine 5, C++ and Blueprints.">Programmeur gameplay, projet en équipe. Unreal Engine 5, C++ et Blueprints.</p>
-        <p data-en="An adventure game set in a sci-fi station, where the goal is to escape by ship. You progress with a gravity gun, pressure plates, cameras and a maze.">Un jeu d’aventure dans une station de science-fiction, dont le but est de s’échapper en vaisseau. On avance avec un pistolet à gravité, des plaques de pression, des caméras et un labyrinthe.</p>
-      </article>
-      <article class="fiche">
-        <h3 data-en="Email classifier">Classifieur d’e-mails</h3>
-        <p class="infos" data-en="Machine learning. Python, scikit-learn, SQLite.">Apprentissage automatique. Python, scikit-learn, SQLite.</p>
-        <p data-en="A model that labels an email as normal, spam or phishing, trained from a set of 36,781 messages. An interface lets you test it, and a script shows which words drive its decision.">Un modèle qui classe un e-mail comme normal, spam ou hameçonnage, entraîné à partir d’une base de 36 781 messages. Une interface permet de le tester, et un script montre les mots qui influencent sa décision.</p>
-      </article>
-      <article class="fiche">
-        <h3 data-en="2D fighting game">Combat 2D</h3>
-        <p class="infos" data-en="Undergraduate team project. Unity.">Projet de licence en équipe. Unity.</p>
-        <p data-en="A fighting game for which I made the interface, sound effects, weather, and day and night cycle.">Un jeu de combat dont j’ai réalisé l’interface, les effets sonores, la météo et le cycle jour et nuit.</p>
-      </article>
-      <article class="fiche">
-        <h3 data-en="Parkour game">Jeu de parcours</h3>
-        <p class="infos" data-en="Undergraduate project. Unreal Engine 5.">Projet de licence. Unreal Engine 5.</p>
-        <p data-en="A prototype with climbing, health, fall damage and respawning.">Un prototype avec escalade, système de vie, dégâts de chute et réapparition.</p>
-      </article>
+    <div class="panneau" id="scolaires" role="tabpanel" aria-labelledby="onglet-scolaires">
+      <div class="cartes">
+        <a class="carte" href="projet-robo.html">
+          <span class="vignette vide"><span data-en="Image coming soon">Image à venir</span></span>
+          <span class="nom-projet" data-en="R.0.B.0">R.0.B.0</span>
+        </a>
+        <a class="carte" href="projet-classifieur.html">
+          <span class="vignette vide"><span data-en="Image coming soon">Image à venir</span></span>
+          <span class="nom-projet" data-en="Email classifier">Classifieur d’e-mails</span>
+        </a>
+        <a class="carte" href="projet-combat-2d.html">
+          <span class="vignette vide"><span data-en="Image coming soon">Image à venir</span></span>
+          <span class="nom-projet" data-en="2D fighting game">Combat 2D</span>
+        </a>
+        <a class="carte" href="projet-parcours.html">
+          <span class="vignette vide"><span data-en="Image coming soon">Image à venir</span></span>
+          <span class="nom-projet" data-en="Parkour game">Jeu de parcours</span>
+        </a>
+      </div>
     </div>
-
-    <div class="panneau grille" id="stage" role="tabpanel" aria-labelledby="onglet-stage">
-      <article class="fiche">
-        <h3>Stryge</h3>
-        <p class="infos" data-en="Gameplay programmer, in a team. Unreal Engine 5, Blueprints.">Programmeur gameplay, en équipe. Unreal Engine 5, Blueprints.</p>
-        <p data-en="A horror game. I worked on crouching, checkpoints, collapsing ventilation ducts and sound effects.">Un jeu d’horreur. J’ai travaillé sur la position accroupie, les points de sauvegarde, l’effondrement des conduits de ventilation et les effets sonores.</p>
-      </article>
-      <article class="fiche">
-        <h3 data-en="Control room application">Application de régie</h3>
-        <p class="infos" data-en="Interface design, in a team. Unreal Engine 5, September to December 2026.">Création des interfaces, en équipe. Unreal Engine 5, septembre à décembre 2026.</p>
-        <p data-en="An application for running a live session in front of an audience. An operator chooses what appears on screen, and spectators answer quizzes. I designed and built the operator’s control screen, the audience screen and the quiz screens. Project details are confidential.">Une application pour animer une séance en direct devant un public. Un régisseur choisit ce qui s’affiche à l’écran, et les spectateurs répondent à des quiz. J’ai conçu et intégré l’écran de contrôle du régisseur, l’écran du public et ceux des quiz. Les détails du projet sont confidentiels.</p>
-      </article>
-      <article class="fiche">
-        <h3 data-en="Medicine scanner">Scan de médicaments</h3>
-        <p class="infos" data-en="Saint-Esprit hospital, June 2024. Python.">Centre Hospitalier de Saint-Esprit, juin 2024. Python.</p>
-        <p data-en="An application that reads the Data Matrix code on medicine boxes, finds the matching information and saves it to the hospital database.">Une application qui lit le code Data Matrix des boîtes de médicaments, retrouve les informations associées et les enregistre dans la base de l’hôpital.</p>
-      </article>
+    <div class="panneau" id="stage" role="tabpanel" aria-labelledby="onglet-stage">
+      <div class="cartes">
+        <a class="carte" href="projet-stryge.html">
+          <span class="vignette vide"><span data-en="Image coming soon">Image à venir</span></span>
+          <span class="nom-projet" data-en="Stryge">Stryge</span>
+        </a>
+        <a class="carte" href="projet-regie.html">
+          <span class="vignette vide"><span data-en="Confidential visuals">Visuels confidentiels</span></span>
+          <span class="nom-projet" data-en="Control room application">Application de régie</span>
+        </a>
+        <a class="carte" href="projet-scan.html">
+          <span class="vignette vide"><span data-en="Image coming soon">Image à venir</span></span>
+          <span class="nom-projet" data-en="Medicine scanner">Scan de médicaments</span>
+        </a>
+      </div>
     </div>
   </div>
 </section>

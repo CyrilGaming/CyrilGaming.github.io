@@ -2,6 +2,8 @@
 @font-face{font-family:"Atkinson";src:url(../fonts/atkinson.woff2) format("woff2");font-weight:200 800;font-display:swap}
 
 :root{
+  --vide-a:#e3ebf4;
+  --vide-b:#d6e0ec;
   --ciel:#c3dff5;
   --fond:#ffffff;
   --texte:#182338;
@@ -23,6 +25,8 @@
   color-scheme:light;
 }
 :root[data-theme=nuit]{
+  --vide-a:#1b2742;
+  --vide-b:#22304f;
   --ciel:#14213f;
   --fond:#10182b;
   --texte:#e9eef7;
@@ -162,11 +166,52 @@ textarea{min-height:11rem;resize:vertical}
 .pied a{color:#fff}
 .pied a+a{margin-left:1.25rem}
 
+/* Cartes de projet : image et nom, menant à la page du projet */
+.cartes{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:2.5rem 2rem;margin-top:2.25rem}
+.cartes.une{grid-template-columns:minmax(0,1fr)}
+.panneau .cartes{margin-top:0}
+.carte{display:block;color:var(--texte);text-decoration:none}
+.vignette{display:block;aspect-ratio:16/10;border-radius:6px;overflow:hidden;background:var(--vide-a)}
+.bande .vignette img{width:100%;height:100%;object-fit:cover;border-radius:0;transition:transform .45s cubic-bezier(.2,.7,.2,1)}
+.vide{display:grid;place-items:center;color:var(--doux);font-weight:700;
+  background:repeating-conic-gradient(var(--vide-a) 0 25%,var(--vide-b) 0 50%) 0 0/44px 44px}
+.bande.nuit .vide{--vide-a:#3a2160;--vide-b:#341c57;color:#cdbfe0}
+.nom-projet{display:block;font:700 1.4rem/1.2 "Bricolage",sans-serif;margin-top:.85rem;text-decoration:underline;text-decoration-color:transparent;text-decoration-thickness:2px;text-underline-offset:.2em;transition:text-decoration-color .2s}
+.carte:hover .nom-projet,.carte:focus-visible .nom-projet{text-decoration-color:currentColor}
+.carte:hover .vignette img{transform:scale(1.04)}
+.vedette .vignette{aspect-ratio:21/9}
+.vedette .nom-projet{font-size:clamp(2rem,4vw,3rem);font-weight:800;letter-spacing:-.02em}
+
+/* Page d'un projet */
+.tete-projet .largeur{display:block;padding-block:2rem 6.5rem}
+.retour{color:var(--texte);font-weight:700}
+.retour::before{content:"‹ ";}
+.categorie{color:var(--doux);font-weight:700;margin-top:2rem}
+.tete-projet h1{font-size:clamp(2.6rem,6vw,4.6rem);font-weight:800;letter-spacing:-.035em;margin-top:.4rem;max-width:20ch}
+.projet-detail{padding-top:.5rem}
+.projet-detail .largeur{position:relative}
+.vignette.grande{aspect-ratio:16/9}
+.galerie{display:grid;grid-template-columns:2fr 1fr;grid-template-rows:1fr 1fr;gap:.6rem;aspect-ratio:2.05/1}
+.galerie img{height:100%;min-height:0;object-fit:cover}
+.galerie img:first-child{grid-row:1/3}
+.detail{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,4fr);gap:3rem;margin-top:2.75rem;align-items:start}
+.chapeau{font-size:1.25rem}
+.faits{margin:0;border-top:4px solid var(--herbe);padding-top:.5rem}
+.faits dt{font-weight:700;margin-top:1rem}
+.faits dd{margin:0;color:var(--doux)}
+.suivant{margin-top:4rem;padding-top:1.5rem;border-top:1px solid var(--trait);display:flex;flex-wrap:wrap;gap:.25rem 1rem;align-items:baseline}
+.suivant span{color:var(--doux)}
+.suivant a{font:700 1.5rem "Bricolage",sans-serif}
+
 @media(max-width:800px){
-  .accueil .largeur,.avec-image,.avec-image.inverse,.vedette .corps,.grille,#stage,.parcours,.contact{grid-template-columns:minmax(0,1fr)}
+  .cartes,.detail,.galerie,.accueil .largeur,.avec-image,.avec-image.inverse,.vedette .corps,.grille,#stage,.parcours,.contact{grid-template-columns:minmax(0,1fr)}
   .accueil .largeur{gap:1rem;padding-bottom:7rem}
   .avec-image{gap:1.5rem}
   .inverse img{order:0}
+  .galerie{grid-template-rows:auto;aspect-ratio:auto}
+  .galerie img:first-child{grid-row:auto}
+  .vedette .vignette{aspect-ratio:16/10}
+  .detail{gap:2rem}
   .contact{gap:2.5rem}
   .entete{position:static}
   .menu{order:3;width:100%}
