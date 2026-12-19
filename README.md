@@ -14,4 +14,4 @@ Le texte français est dans le HTML, sa traduction anglaise dans l'attribut `dat
 L'adresse https://cyrilgaming.github.io/?lang=en ouvre le site en anglais.
 Pour changer l'adresse qui reçoit les messages, créer une clé sur web3forms.com et la coller dans le champ `access_key` de `contact.html`.
 
-Polices : Bricolage Grotesque et Atkinson Hyperlegible Next (licence SIL OFL 1.1).
+Polices : Archivo et Manrope (licence SIL OFL 1.1).

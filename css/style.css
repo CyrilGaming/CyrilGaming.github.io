@@ -1,5 +1,5 @@
-@font-face{font-family:"Bricolage";src:url(../fonts/bricolage.woff2) format("woff2");font-weight:200 800;font-display:swap}
-@font-face{font-family:"Atkinson";src:url(../fonts/atkinson.woff2) format("woff2");font-weight:200 800;font-display:swap}
+@font-face{font-family:"Archivo";src:url(../fonts/archivo.woff2) format("woff2");font-weight:100 900;font-stretch:62% 125%;font-display:swap}
+@font-face{font-family:"Manrope";src:url(../fonts/manrope.woff2) format("woff2");font-weight:200 800;font-display:swap}
 
 :root{
   --vide-a:#e3ebf4;
@@ -48,8 +48,8 @@
 }
 *,*::before,*::after{box-sizing:border-box}
 html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
-body{margin:0;overflow-x:clip;background:var(--fond);color:var(--texte);transition:background-color .35s,color .35s;font:400 1.0625rem/1.6 "Atkinson",system-ui,sans-serif}
-h1,h2,h3{font-family:"Bricolage",system-ui,sans-serif;line-height:1.08;margin:0;text-wrap:balance}
+body{margin:0;overflow-x:clip;font-feature-settings:"ss01";background:var(--fond);color:var(--texte);transition:background-color .35s,color .35s;font:400 1.0625rem/1.6 "Manrope",system-ui,sans-serif}
+h1,h2,h3{font-family:"Archivo",system-ui,sans-serif;font-stretch:112%;line-height:1.08;margin:0;text-wrap:balance}
 p{margin:0}
 a{color:var(--accent);text-underline-offset:.2em}
 a:hover{color:var(--accent-fort)}
@@ -63,10 +63,10 @@ a:hover{color:var(--accent-fort)}
 .entete .largeur{display:flex;flex-wrap:wrap;align-items:center;gap:.4rem 1.75rem;padding-block:.8rem}
 .entete a{color:var(--texte);text-decoration:none;display:inline-block;padding:.4rem 0}
 .entete a:hover,.entete a[aria-current]{text-decoration:underline;text-decoration-thickness:2px}
-.nom{font:700 1.2rem "Bricolage",sans-serif;margin-right:auto}
+.nom{font:700 1.2rem "Archivo",sans-serif;margin-right:auto}
 .menu{display:flex;gap:1.5rem}
 .reglages{display:flex;gap:.5rem}
-.reglages button,.outils button{font:600 1rem "Atkinson",sans-serif;color:var(--texte);background:transparent;border:2px solid var(--texte);border-radius:6px;min-height:44px;padding:.4rem .9rem;cursor:pointer}
+.reglages button,.outils button{font:600 1rem "Manrope",sans-serif;color:var(--texte);background:transparent;border:2px solid var(--texte);border-radius:6px;min-height:44px;padding:.4rem .9rem;cursor:pointer}
 .reglages button:hover,.outils button:hover{background:var(--fond)}
 html:not(.js) .reglages{display:none}
 section[id]{scroll-margin-top:4.5rem}
@@ -83,7 +83,7 @@ sup{line-height:0;font-size:.65em}
   background-position:8% 22%,47% 12%,92% 34%,72% 8%,4% 74%}
 [data-theme=nuit] .etoiles{opacity:1}
 .actions{display:flex;flex-wrap:wrap;gap:.75rem;margin-top:2rem}
-.bouton{display:inline-block;font:700 1.0625rem/1.2 "Atkinson",sans-serif;padding:.9rem 1.35rem;border:2px solid var(--bouton);border-radius:6px;background:var(--bouton);color:#fff;text-decoration:none;cursor:pointer}
+.bouton{display:inline-block;font:700 1.0625rem/1.2 "Manrope",sans-serif;padding:.9rem 1.35rem;border:2px solid var(--bouton);border-radius:6px;background:var(--bouton);color:#fff;text-decoration:none;cursor:pointer}
 .bouton:hover{background:var(--bouton-fort);border-color:var(--bouton-fort);color:#fff}
 .bouton.second{background:transparent;border-color:var(--accent);color:var(--accent-fort)}
 .bouton.second:hover{background:var(--fond);color:var(--accent-fort)}
@@ -124,7 +124,7 @@ sup{line-height:0;font-size:.65em}
 .titre-onglets{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:1.25rem 2rem}
 .onglets{display:flex;flex-wrap:wrap;gap:.25rem}
 .onglets[hidden],.outils[hidden],.panneau[hidden]{display:none}
-.onglets button{font:700 1.1rem "Atkinson",sans-serif;color:var(--doux);background:none;border:0;border-bottom:4px solid var(--trait);min-height:48px;padding:.5rem 1.1rem;cursor:pointer;transition:color .2s,border-color .2s}
+.onglets button{font:700 1.1rem "Manrope",sans-serif;color:var(--doux);background:none;border:0;border-bottom:4px solid var(--trait);min-height:48px;padding:.5rem 1.1rem;cursor:pointer;transition:color .2s,border-color .2s}
 .onglets button:hover{color:var(--texte)}
 .onglets button[aria-selected=true]{color:var(--texte);border-color:var(--accent)}
 .panneau{margin-top:2.75rem;animation:arrive .4s cubic-bezier(.2,.7,.2,1)}
@@ -168,7 +168,7 @@ textarea{min-height:11rem;resize:vertical}
 
 /* Cartes de projet : image, titre et bouton vers la page du projet.
    Les images font 60 % de leur ancienne taille. */
-.cartes{display:grid;grid-template-columns:repeat(3,minmax(0,calc((100% - 4rem) / 3 * .6)));gap:2.5rem 2rem;margin-top:2.25rem}
+.cartes{display:grid;grid-template-columns:repeat(4,minmax(0,calc((100% - 6rem) / 4 * .75)));gap:2.5rem 2rem;margin-top:2.25rem}
 .panneau .cartes{margin-top:0}
 .carte{color:var(--texte);display:flex;flex-direction:column}
 .carte-texte{flex:1;display:flex;flex-direction:column;align-items:flex-start}
@@ -177,10 +177,10 @@ textarea{min-height:11rem;resize:vertical}
 .vide{display:grid;place-items:center;text-align:center;padding:.5rem;color:var(--doux);font-weight:700;font-size:.95rem;
   background:repeating-conic-gradient(var(--vide-a) 0 25%,var(--vide-b) 0 50%) 0 0/36px 36px}
 .bande.nuit .vide{--vide-a:#3a2160;--vide-b:#341c57;color:#cdbfe0}
-.nom-projet{font:700 1.3rem/1.2 "Bricolage",sans-serif;margin:.85rem 0 .9rem}
+.nom-projet{font:700 1.15rem/1.2 "Archivo",sans-serif;margin:.85rem 0 .9rem}
 .carte .bouton{margin-top:auto;padding:.65rem 1rem;font-size:1rem}
 .cartes.une{grid-template-columns:minmax(0,1fr)}
-.vedette{display:grid;grid-template-columns:minmax(0,3fr) minmax(0,2fr);gap:2.5rem;align-items:center}
+.vedette{display:grid;grid-template-columns:minmax(0,45%) minmax(0,1fr);gap:2.5rem;align-items:center}
 .vedette .vignette{aspect-ratio:21/9}
 .vedette .nom-projet{font-size:clamp(2rem,4vw,3rem);font-weight:800;letter-spacing:-.02em;margin-top:0}
 .vedette .carte-texte{flex:none}
@@ -188,39 +188,37 @@ textarea{min-height:11rem;resize:vertical}
 .bande.nuit .bouton.second{border-color:#cba6f7;color:#fff}
 .bande.nuit .bouton.second:hover{background:#cba6f7;color:#2a1547}
 
-/* Page d'un projet */
-.tete-projet .largeur{display:block;padding-block:2rem 6.5rem}
-.retour{color:var(--texte);font-weight:700}
-.retour::before{content:"‹ ";}
-.categorie{color:var(--doux);font-weight:700;margin-top:2rem}
-.tete-projet h1{font-size:clamp(2.6rem,6vw,4.6rem);font-weight:800;letter-spacing:-.035em;margin-top:.4rem;max-width:20ch}
+/* Page d'un projet : texte et faits à gauche, images plus petites à droite */
+.tete-projet .largeur{display:block;padding-block:1.75rem 6.5rem}
+.retour{margin-bottom:.5rem}
+.categorie{color:var(--doux);font-weight:700;margin-top:1.75rem}
+.tete-projet h1{font-size:clamp(2.4rem,5.5vw,4.2rem);font-weight:800;letter-spacing:-.03em;margin-top:.35rem;max-width:20ch}
 .projet-detail{padding-top:.5rem}
 .projet-detail .largeur{position:relative}
-.vignette.grande{aspect-ratio:16/9}
-.galerie{display:grid;grid-template-columns:2fr 1fr;grid-template-rows:1fr 1fr;gap:.6rem;aspect-ratio:2.05/1}
-.galerie img{height:100%;min-height:0;object-fit:cover}
-.galerie img:first-child{grid-row:1/3}
-.detail{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,4fr);gap:3rem;margin-top:2.75rem;align-items:start}
-.chapeau{font-size:1.25rem}
-.faits{margin:0;border-top:4px solid var(--herbe);padding-top:.5rem}
-.faits dt{font-weight:700;margin-top:1rem}
-.faits dd{margin:0;color:var(--doux)}
-.suivant{margin-top:4rem;padding-top:1.5rem;border-top:1px solid var(--trait);display:flex;flex-wrap:wrap;gap:.25rem 1rem;align-items:baseline}
-.suivant span{color:var(--doux)}
-.suivant a{font:700 1.5rem "Bricolage",sans-serif}
+.disposition{display:grid;grid-template-columns:minmax(0,6fr) minmax(0,5fr);gap:3.5rem;align-items:start}
+.chapeau{font-size:1.2rem;line-height:1.65}
+.projet-detail h2{font-size:1.25rem;margin:2.25rem 0 .25rem;letter-spacing:0}
+.projet-detail ul{margin-top:.5rem}
+.faits{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:1.1rem 2rem;margin:2.25rem 0 0;padding-top:1.25rem;border-top:4px solid var(--herbe)}
+.faits div{min-width:0}
+.faits dt{font-weight:700}
+.faits dd{margin:.15rem 0 0;color:var(--doux)}
+.visuels{display:grid;gap:.6rem;max-width:26rem;justify-self:end;width:100%}
+.visuels .miniatures{display:grid;grid-template-columns:1fr 1fr;gap:.6rem}
+.visuels img{display:block;width:100%;height:auto;aspect-ratio:16/10;object-fit:cover;border-radius:6px}
+.suivant{margin-top:4rem;padding-top:1.5rem;border-top:1px solid var(--trait);display:flex;flex-wrap:wrap;gap:1rem 1.5rem;align-items:center;justify-content:space-between}
 
 @media(max-width:800px){
-  .detail,.galerie,.accueil .largeur,.avec-image,.avec-image.inverse,.vedette .corps,.grille,#stage,.parcours,.contact{grid-template-columns:minmax(0,1fr)}
+  .disposition,.accueil .largeur,.avec-image,.avec-image.inverse,.vedette .corps,.grille,#stage,.parcours,.contact{grid-template-columns:minmax(0,1fr)}
   .accueil .largeur{gap:1rem;padding-bottom:7rem}
   .avec-image{gap:1.5rem}
   .inverse img{order:0}
-  .galerie{grid-template-rows:auto;aspect-ratio:auto}
-  .galerie img:first-child{grid-row:auto}
+  .visuels{justify-self:start;max-width:none;order:-1}
+  .faits{grid-template-columns:minmax(0,1fr)}
   .vedette .vignette{aspect-ratio:16/10}
-  .cartes{grid-template-columns:minmax(0,60%)}
-  .vedette{grid-template-columns:minmax(0,60%);gap:0}
+  .cartes{grid-template-columns:repeat(2,minmax(0,1fr));gap:2rem 1.25rem}
+  .vedette{grid-template-columns:minmax(0,100%);gap:0}
   .vedette .nom-projet{margin-top:.85rem}
-  .detail{gap:2rem}
   .contact{gap:2.5rem}
   .entete{position:static}
   .menu{order:3;width:100%}
